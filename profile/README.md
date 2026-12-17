@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://cobeal.com"><img src="cobeal-banner.png" alt="Cobeal" width="100%"></a>
+  <a href="https://cobeal.com"><img src="https://raw.githubusercontent.com/COBEAL/.github/main/profile/cobeal-banner.png" alt="Cobeal" width="100%"></a>
 </p>
 
 <h3 align="center">Trusted EPCIC partner for critical infrastructure</h3>
@@ -16,7 +16,7 @@
   <a href="#contact"><strong>Contact</strong></a>
 </p>
 
-<p align="center"><img src="assets/stats.svg" alt="Founded 1963 · EPCIC end-to-end delivery · Onshore and offshore · Worldwide, Americas to the Middle East" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/COBEAL/.github/main/profile/assets/stats.png" alt="Founded 1963 · EPCIC end-to-end delivery · Onshore and offshore · Worldwide, Americas to the Middle East" width="100%"></p>
 
 **The Cobeal Group** engineers, procures, constructs, installs, commissions and maintains the controlled environments that critical work depends on. Founded in 1963, Cobeal has delivered projects across the Americas, Europe, Asia and the Middle East.
 
@@ -24,13 +24,13 @@
 
 <table>
   <tr>
-    <td width="33%"><a href="https://cobeal.github.io/capabilities/epcic.html"><img src="assets/tile-epcic.svg" alt="EPCIC delivery: engineering, procurement, construction, installation, commissioning and maintenance" width="100%"></a></td>
-    <td width="33%"><a href="https://cobeal.github.io/capabilities/vaults-and-preservation.html"><img src="assets/tile-vault.svg" alt="Vaults and preservation: controlled environments for archives, art and seed and biodiversity storage" width="100%"></a></td>
-    <td width="33%"><a href="https://cobeal.github.io/capabilities/cleanrooms-and-biosafety.html"><img src="assets/tile-cleanroom.svg" alt="Cleanrooms and biosafety: pharmaceutical, semiconductor and healthcare, with IQ/OQ/PQ validation" width="100%"></a></td>
+    <td width="33%"><a href="https://cobeal.github.io/capabilities/epcic.html"><img src="https://raw.githubusercontent.com/COBEAL/.github/main/profile/assets/tile-epcic.png" alt="EPCIC delivery: engineering, procurement, construction, installation, commissioning and maintenance" width="100%"></a></td>
+    <td width="33%"><a href="https://cobeal.github.io/capabilities/vaults-and-preservation.html"><img src="https://raw.githubusercontent.com/COBEAL/.github/main/profile/assets/tile-vault.png" alt="Vaults and preservation: controlled environments for archives, art and seed and biodiversity storage" width="100%"></a></td>
+    <td width="33%"><a href="https://cobeal.github.io/capabilities/cleanrooms-and-biosafety.html"><img src="https://raw.githubusercontent.com/COBEAL/.github/main/profile/assets/tile-cleanroom.png" alt="Cleanrooms and biosafety: pharmaceutical, semiconductor and healthcare, with IQ/OQ/PQ validation" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="33%"><a href="https://cobeal.github.io/capabilities/defense-infrastructure.html"><img src="assets/tile-defense.svg" alt="Defense infrastructure: blast-resistant shelters, mobile units and resilient infrastructure" width="100%"></a></td>
-    <td width="33%"><a href="https://cobeal.github.io/capabilities/circular-economy.html"><img src="assets/tile-circular.svg" alt="Circular economy: waste-to-value facilities, energy audits and refrigerant transformation" width="100%"></a></td>
+    <td width="33%"><a href="https://cobeal.github.io/capabilities/defense-infrastructure.html"><img src="https://raw.githubusercontent.com/COBEAL/.github/main/profile/assets/tile-defense.png" alt="Defense infrastructure: blast-resistant shelters, mobile units and resilient infrastructure" width="100%"></a></td>
+    <td width="33%"><a href="https://cobeal.github.io/capabilities/circular-economy.html"><img src="https://raw.githubusercontent.com/COBEAL/.github/main/profile/assets/tile-circular.png" alt="Circular economy: waste-to-value facilities, energy audits and refrigerant transformation" width="100%"></a></td>
   </tr>
 </table>
 
@@ -38,13 +38,13 @@
 
 ## Cobeal Systems, Inc.
 
-<p align="center"><img src="assets/feature-systems.svg" alt="Cobeal Systems, Inc.: critical artificial intelligence platform for the operators of essential infrastructure" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/COBEAL/.github/main/profile/assets/feature-systems.png" alt="Cobeal Systems, Inc.: critical artificial intelligence platform for the operators of essential infrastructure" width="100%"></p>
 
 Cobeal Systems builds Cobeal's proprietary critical artificial intelligence platform, bringing decades of field experience in controlled environments together with frontier technology.
 
 ## Post-quantum security
 
-<p align="center"><img src="assets/feature-pqc.svg" alt="Post-quantum security: ready before quantum arrives" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/COBEAL/.github/main/profile/assets/feature-pqc.png" alt="Post-quantum security: ready before quantum arrives" width="100%"></p>
 
 Critical infrastructure runs for decades, so the cryptography protecting it has to be ready first. Our research is open:
 
